@@ -1,4 +1,4 @@
-# 🐾 Cat Shelter Shifts
+# 🐾 Cat Shelter Shifts APP
 
 An Expo (React Native) app for scheduling volunteers at a small cat shelter (about 40 volunteers and 30 cats).
 Built for the Savonia UX course case "Cat Shelter Shifts". All data is hard-coded and there is no backend.
