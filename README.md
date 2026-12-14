@@ -4,6 +4,10 @@ An Expo (React Native) app for scheduling volunteers at a small cat shelter (abo
 Built for the Savonia UX course case "Cat Shelter Shifts". All data is hard-coded and there is no backend.
 
 ## Screens (3)
+<img width="720" height="1600" alt="catshelter1" src="https://github.com/user-attachments/assets/e15401fe-a88a-464a-87a0-a933827915f2" />
+<img width="720" height="1600" alt="catshelter2" src="https://github.com/user-attachments/assets/9a80f4ff-acfe-4100-bd21-4205f52dabf3" />
+<img width="720" height="1600" alt="catshelter3" src="https://github.com/user-attachments/assets/69b4d90b-6fb3-4ef0-87d1-31da0f026ede" />
+<img width="720" height="1600" alt="cat4" src="https://github.com/user-attachments/assets/444848cd-694b-4f0c-a785-20bcbf14d0fa" />
 
 | # | Screen | What it does |
 |---|--------|--------------|
